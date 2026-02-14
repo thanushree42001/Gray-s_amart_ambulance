@@ -1,0 +1,9 @@
+Metric,Value,Ambulance_Standard,Status
+Precision,0.5714285714285714,>50%,✓
+Recall,1.0,>95%,✓
+Specificity,0.8125,>70%,✓
+F1-Score,0.7272727272727273,>75%,⚠️
+False Positive Rate,0.1875,<30%,✓
+False Negative Rate,0.0,<5%,✓
+Accuracy,0.85,N/A,N/A
+ROC AUC,0.953125,>85%,✓
